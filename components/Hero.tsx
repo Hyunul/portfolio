@@ -10,7 +10,7 @@ const metrics = [
 export const contacts = [
   { label: "jungwj1023@gmail.com", href: "mailto:jungwj1023@gmail.com" },
   { label: "010-3240-6874", href: "tel:010-3240-6874" },
-  { label: "github.com/hyunul", href: "https://github.com/hyunul" },
+  { label: "github.com/Hyunul", href: "https://github.com/Hyunul" },
   { label: "hyunul.tistory.com", href: "https://hyunul.tistory.com" },
 ];
 
@@ -29,7 +29,7 @@ export default function Hero() {
               백엔드 개발자 정우진입니다.
             </h1>
             <p className="max-w-[736px] text-lg leading-relaxed text-slate-300 break-keep">
-              KISTI 국가슈퍼컴퓨팅센터 웹 시스템 3종을 2년간 개발하고 운영했습니다. 화면, 서버 로직, SQL을 함께
+              KISTI 국가슈퍼컴퓨팅센터 웹 시스템 3종을 2년 6개월간 개발하고 운영했습니다. 화면, 서버 로직, SQL을 함께
               추적해 같은 문제가 다시 생기지 않는 자리를 고칩니다.
             </p>
             <div className="flex flex-wrap gap-x-7 gap-y-2 text-[15px] font-medium">
