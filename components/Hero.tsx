@@ -1,10 +1,10 @@
 import Image from "next/image";
 
 const metrics = [
-  ["256개", "JSP 출력 방어를 공통 태그로 표준화"],
-  ["7 → 0건", "메인 요청당 외부 API 호출"],
+  ["256개", "XSS 출력 이스케이프를 적용한 JSP"],
+  ["9 → 0회", "메인 요청당 최대 외부 API 호출"],
   ["3 → 1개", "통계 집계 SQL 통합"],
-  ["3회", "취약점 진단 무중단 대응"],
+  ["47개", "보안 점검 대상에서 삭제한 미사용 페이지"],
 ];
 
 export const contacts = [
@@ -29,7 +29,7 @@ export default function Hero() {
               백엔드 개발자 정우진입니다.
             </h1>
             <p className="max-w-[736px] text-lg leading-relaxed text-slate-300 break-keep">
-              KISTI 국가슈퍼컴퓨팅센터 웹 시스템 3종을 2년 6개월간 개발하고 운영했습니다. 화면, 서버 로직, SQL을 함께
+              KISTI 국가슈퍼컴퓨팅센터 웹 시스템 3종을 2년 7개월간 개발하고 운영했습니다. 화면, 서버 로직, SQL을 함께
               추적해 같은 문제가 다시 생기지 않는 자리를 고칩니다.
             </p>
             <div className="flex flex-wrap gap-x-7 gap-y-2 text-[15px] font-medium">
