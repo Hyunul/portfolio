@@ -1,17 +1,11 @@
 import Image from "next/image";
+import Contacts from "./Contacts";
 
 const metrics = [
   ["256개", "XSS 출력 이스케이프를 적용한 JSP"],
   ["9 → 0회", "메인 요청당 최대 외부 API 호출"],
-  ["3 → 1개", "통계 집계 SQL 통합"],
-  ["47개", "보안 점검 대상에서 삭제한 미사용 페이지"],
-];
-
-export const contacts = [
-  { label: "jungwj1023@gmail.com", href: "mailto:jungwj1023@gmail.com" },
-  { label: "010-3240-6874", href: "tel:010-3240-6874" },
-  { label: "github.com/Hyunul", href: "https://github.com/Hyunul" },
-  { label: "hyunul.tistory.com", href: "https://hyunul.tistory.com" },
+  ["26 → 0.2초", "신청서 목록 쿼리 (개발 DB)"],
+  ["311건", "9개월간 처리한 문의와 등록 심사"],
 ];
 
 export default function Hero() {
@@ -29,16 +23,10 @@ export default function Hero() {
               백엔드 개발자 정우진입니다.
             </h1>
             <p className="max-w-[736px] text-lg leading-relaxed text-slate-300 break-keep">
-              KISTI 국가슈퍼컴퓨팅센터 웹 시스템 3종을 2년 7개월간 개발하고 운영했습니다. 화면, 서버 로직, SQL을 함께
-              추적해 같은 문제가 다시 생기지 않는 자리를 고칩니다.
+              KISTI 국가슈퍼컴퓨팅센터 웹 시스템 3종을 2년 7개월간 개발하고 운영했습니다. 2026년 3월부터는
+              3종의 개발과 운영을 전담하며 현업 담당자와 직접 협의했습니다. 화면, 서버 로직, SQL을 함께 추적해 같은 문제가 다시 생기지 않는 자리를 고칩니다.
             </p>
-            <div className="flex flex-wrap gap-x-7 gap-y-2 text-[15px] font-medium">
-              {contacts.map((c) => (
-                <a key={c.href} href={c.href} target={c.href.startsWith("http") ? "_blank" : undefined} rel="noopener noreferrer" className="hover:text-sky-300">
-                  {c.label}
-                </a>
-              ))}
-            </div>
+            <Contacts />
           </div>
           <Image
             src="/profile.jpg"

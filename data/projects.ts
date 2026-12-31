@@ -23,13 +23,12 @@ export const projects: Project[] = [
     title: "CBT Exam Platform",
     type: "Full-stack",
     period: "2025.11 ~ 2026.10",
-    status: "운영 중",
+    status: "운영 종료",
     summary: "여러 자격증의 기출문제를 실제 시험처럼 풀어 보는 CBT 웹 서비스",
     description:
-      "게스트와 회원 응시, 답안 자동 저장, 서버 채점, 결과 리뷰, 실기 학습 모드, 종목별 랭킹을 제공합니다. 기출 PDF와 블로그를 파싱해 3,320문항을 적재했고, GCP VM에서 Nginx(TLS), Spring Boot, Next.js, MySQL, Redis를 Docker Compose로 운영합니다. GitHub Actions가 단위 테스트부터 MySQL을 포함한 전체 스택 통합 검증, 커밋 SHA 이미지 배포까지 자동으로 진행합니다.",
+      "게스트와 회원 응시, 답안 자동 저장, 서버 채점, 결과 리뷰, 실기 학습 모드, 종목별 랭킹을 제공했습니다. 기출 PDF와 블로그를 파싱해 3,320문항을 적재했고, GCP VM에서 Nginx(TLS), Spring Boot, Next.js, MySQL, Redis를 Docker Compose로 운영했습니다. GitHub Actions가 단위 테스트부터 MySQL을 포함한 전체 스택 통합 검증, 커밋 SHA 이미지 배포까지 자동으로 진행했습니다. 현재 서버는 종료했습니다.",
     image: "/cbt-architecture.png",
     links: [
-      { label: "서비스 바로가기", href: "https://cert-cbt.site" },
       { label: "GitHub 저장소", href: "https://github.com/Hyunul/CBT" },
     ],
     metrics: [
